@@ -8,7 +8,9 @@
     "username" : "Admin0",
     "password" : "admin1234",
     "expected" : "Invalid Cred",
-    "expected1" : "Invalid Cred"
+    "expected1" : "Invalid Cred",
+    "expected2" : "Invalid Cred"
+    
   },
   {
     "username" : "Admin1",
