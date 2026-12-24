@@ -1,0 +1,65 @@
+{
+  "application": {
+    "name": "SauceDemo",
+    "baseUrl": "https://www.saucedemo.com/"
+  },
+  "credentials": {
+    "standardUser": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    }
+  },
+  "checkout": {
+    "customer": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "333222"
+    },
+    "confirmationMessage": "Thank you for your order!"
+  },
+  "scenarios": [
+    {
+      "id": "SD-001",
+      "name": "Add two accessories to the cart",
+      "description": "Log in and verify two selected accessories in the cart.",
+      "credentialKey": "standardUser",
+      "products": [
+        {
+          "id": "sauce-labs-backpack",
+          "name": "Sauce Labs Backpack",
+          "category": "Bags"
+        },
+        {
+          "id": "sauce-labs-bike-light",
+          "name": "Sauce Labs Bike Light",
+          "category": "Accessories"
+        }
+      ],
+      "expectedCartCount": 2
+    },
+    {
+      "id": "SD-002",
+      "name": "Add three apparel products to the cart",
+      "description": "Log in and verify three selected apparel products in the cart.",
+      "credentialKey": "standardUser",
+      "products": [
+        {
+          "id": "sauce-labs-bolt-t-shirt",
+          "name": "Sauce Labs Bolt T-Shirt",
+          "category": "Clothing"
+        },
+        {
+          "id": "sauce-labs-fleece-jacket",
+          "name": "Sauce Labs Fleece Jacket",
+          "category": "Outerwear"
+        },
+        {
+          "id": "sauce-labs-onesie",
+          "name": "Sauce Labs Onesie",
+          "category": "Clothing"
+        }
+      ],
+      "expectedCartCount": 3
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+   "students" :[
+      {
+        "studentId" : "ST001",
+        "personalDetails":{
+            "firstName": "Rahul",
+            "lastName" : "Patil",
+            "age": 25
+        },
+        "courseDetails" : {
+            "courseName": "Playwright",
+            "duration" : "3.5 Months",
+            "fees" : 25000
+        },
+        "Subjects": [
+            {
+                "subjectName": "Javascript",
+                "marks": 85
+            },
+            {
+                "subjectName": "Typescript",
+                "marks": 90
+            }
+        ]
+      },
+       {
+        "studentId" : "ST002",
+        "personalDetails":{
+            "firstName": "Priya",
+            "lastName" : "Sharma",
+            "age": 23
+        },
+        "courseDetails" : {
+            "courseName": "Python",
+            "duration" : "4.5 Months",
+            "fees" : 35000
+        },
+        "Subjects": [
+            {
+                "subjectName": "Python",
+                "marks": 88
+            },
+            {
+                "subjectName": "SQL",
+                "marks": 92
+            }
+        ]
+      },
+        {
+        "studentId" : "ST003",
+        "personalDetails":{
+            "firstName": "Rohit",
+            "lastName" : "Sharma",
+            "age": 33
+        },
+        "courseDetails" : {
+            "courseName": "Python",
+            "duration" : "4.5 Months",
+            "fees" : 45000
+        },
+        "Subjects": [
+            {
+                "subjectName": "Java",
+                "marks": 88
+            },
+            {
+                "subjectName": "C#",
+                "marks": 92
+            }
+        ]
+      }
+      
+   ]
+}

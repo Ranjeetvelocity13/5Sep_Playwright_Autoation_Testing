@@ -1,0 +1,16 @@
+{
+    "categories": [
+     {
+        "categoryName": "Electronics",
+        "Product" : [
+            "Laptop","Mobile", "Tablet"
+        ]
+     },
+     {
+        "categoryName": "Clothing",
+        "Product" : [
+            "Shirt","Jeans","Jacket"
+        ]
+     }
+    ]
+}
